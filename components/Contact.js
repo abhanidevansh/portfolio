@@ -50,17 +50,6 @@ export default function Contact() {
               @abhanidevansh
             </span>
           </a>
-          <a
-            href="https://github.com/abhanidevansh"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="focus-ring flex items-center justify-between rounded-md border border-line px-4 py-3 hover:border-teal transition-colors"
-          >
-            <span className="text-sm font-medium text-ink">GitHub</span>
-            <span className="text-sm font-mono text-teal-dark">
-              @abhanidevansh
-            </span>
-          </a>
         </div>
       </div>
     </section>
