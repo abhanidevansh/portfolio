@@ -2,8 +2,16 @@ import StackLayers from "./StackLayers";
 
 export default function Hero() {
   return (
-    <section id="top" className="max-w-content mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28">
-      <div className="grid md:grid-cols-[1.15fr,0.85fr] gap-12 md:gap-8 items-center">
+    <section id="top" className="relative max-w-content mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 overflow-hidden">
+      <div
+        className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-teal/10 blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute top-32 -left-20 h-64 w-64 rounded-full bg-rust/10 blur-3xl"
+        aria-hidden="true"
+      />
+      <div className="relative grid md:grid-cols-[1.15fr,0.85fr] gap-12 md:gap-8 items-center">
         <div>
           <p className="eyebrow rise mb-4">// full-stack developer</p>
           <h1 className="rise rise-delay-1 font-display text-4xl sm:text-5xl md:text-[3.4rem] leading-[1.08] font-semibold text-ink">
@@ -24,10 +32,11 @@ export default function Hero() {
               See my work
             </a>
             <a
-              href="#contact"
+              href="/Devansh_Abhani_Resume.pdf"
+              download
               className="focus-ring inline-flex items-center rounded-md border border-ink/15 hover:border-teal hover:text-teal text-sm font-medium px-5 py-3 transition-colors"
             >
-              Hire me on Fiverr
+              Download Resume
             </a>
           </div>
           <p className="rise rise-delay-4 mt-6 text-sm text-muted font-mono">

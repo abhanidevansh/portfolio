@@ -1,4 +1,5 @@
 import LayerDivider from "./LayerDivider";
+import Reveal from "./Reveal";
 
 const ROLES = [
   {
@@ -30,19 +31,18 @@ export default function Experience() {
         Where the skills come from.
       </h2>
       <div className="mt-10 space-y-8">
-        {ROLES.map((role) => (
-          <div
-            key={role.role + role.time}
-            className="grid sm:grid-cols-[180px,1fr] gap-3 sm:gap-8 border-l-2 border-line pl-5 sm:pl-8 relative"
-          >
-            <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-teal" />
-            <p className="text-sm font-mono text-muted">{role.time}</p>
-            <div>
-              <h3 className="font-display font-semibold text-ink">{role.role}</h3>
-              <p className="text-sm text-teal-dark font-medium mb-1">{role.org}</p>
-              <p className="text-muted text-sm leading-relaxed">{role.desc}</p>
+        {ROLES.map((role, i) => (
+          <Reveal key={role.role + role.time} delay={i * 0.1}>
+            <div className="grid sm:grid-cols-[180px,1fr] gap-3 sm:gap-8 border-l-2 border-line pl-5 sm:pl-8 relative">
+              <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-teal" />
+              <p className="text-sm font-mono text-muted">{role.time}</p>
+              <div>
+                <h3 className="font-display font-semibold text-ink">{role.role}</h3>
+                <p className="text-sm text-teal-dark font-medium mb-1">{role.org}</p>
+                <p className="text-muted text-sm leading-relaxed">{role.desc}</p>
+              </div>
             </div>
-          </div>
+          </Reveal>
         ))}
       </div>
     </section>

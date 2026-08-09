@@ -1,4 +1,5 @@
 import LayerDivider from "./LayerDivider";
+import Reveal from "./Reveal";
 
 const SERVICES = [
   {
@@ -32,17 +33,16 @@ export default function Services() {
         What I can build for you.
       </h2>
       <div className="mt-10 grid sm:grid-cols-2 gap-5">
-        {SERVICES.map((service) => (
-          <div
-            key={service.title}
-            className="rounded-xl border border-line bg-white/50 p-6 hover:border-teal/50 transition-colors"
-          >
-            <span className="eyebrow">{service.layer}</span>
-            <h3 className="font-display font-semibold text-ink text-lg mt-2 mb-2">
-              {service.title}
-            </h3>
-            <p className="text-muted text-sm leading-relaxed">{service.desc}</p>
-          </div>
+        {SERVICES.map((service, i) => (
+          <Reveal key={service.title} delay={i * 0.08}>
+            <div className="h-full rounded-xl border border-line bg-white/50 p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-md hover:border-teal/50">
+              <span className="eyebrow">{service.layer}</span>
+              <h3 className="font-display font-semibold text-ink text-lg mt-2 mb-2">
+                {service.title}
+              </h3>
+              <p className="text-muted text-sm leading-relaxed">{service.desc}</p>
+            </div>
+          </Reveal>
         ))}
       </div>
     </section>
